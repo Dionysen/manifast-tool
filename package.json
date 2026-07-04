@@ -1,0 +1,20 @@
+{
+  "name": "gst-copy-manifest",
+  "version": "1.0.0",
+  "description": "Scan and compare directory manifests for GSTCopy verification",
+  "type": "module",
+  "bin": {
+    "gst-scan": "./scan.js",
+    "gst-compare": "./compare.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "scan": "node scan.js",
+    "compare": "node compare.js"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.14.2"
+  }
+}
